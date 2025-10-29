@@ -1,0 +1,8 @@
+# kubernetes-manifest/namespace.yaml
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: web-lab04
+  labels:
+    project: lab04
+    owner: tienphat
